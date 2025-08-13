@@ -12,8 +12,7 @@ A RESTful API built with Django + Django REST Framework for managing Clients and
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/tanmaynaik/ProjectPlanner.git
-cd ProjectPlanner
+
 ```
 
 ### 2. Set up virtual environment
